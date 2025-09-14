@@ -1,16 +1,16 @@
-; Simple script that assigns a hotkey to
-; comment or uncomment a line inside a file
-; intended for use with apps that allow for dynamic config changes
-; e.g. EqualizerAPO with "Instant mode" on
+; [Win] + [F keys]
+; Toggle Line Comments
 ; made by: Myster, ft. ChatGPT for the ToggleInclude function
 ; version: 2025-05-08
+; comment: Simple script that assigns a hotkey to toggle comments on lines inside files
+; intended for use with apps that allow for real-time config changes, e.g. EqualizerAPO
 
 #SingleInstance Force
 #Persistent
 SendMode Input
 
 ; lines to toggle comments for
-lines_list := ["Include: piano-switch-channels.txt", "Include: piano-speaker.txt", "Include: piano-microphone.txt"]
+lines_list := ["Include: +piano-switch-channels.txt", "Include: +piano-speaker.txt", "Include: +piano-mic.txt", "Include: +mic.txt"]
 
 ; files to choose from
 files_list := ["A:\PlikiAplikacji\System\EqualizerAPO\config\config.txt"]
